@@ -26,3 +26,5 @@ I changed C2 from Instant Claim & Lock to Course Request & Assignment Lock. I wa
 I will also incorporate C7 (Personal Invite Message) as a small supporting feature to protect my instructor satisfaction guardrail.
 - **What I cut, and the “no” I’m protecting the scope from:** I cut C5 (Ranked Preference Submission), C8 (Contract & Payroll Sync), and C10 (AI Course Matchmaker). These features introduce additional complexity without directly addressing my primary persona's core friction. I want to protect the three-week sprint from unnecessary automation, complex integrations, and features that do not significantly contribute to my primary success metric.
 - **Prototype/roadmap screenshot link (paste into your deliverables):** file:///Users/kennedy/Downloads/instructor-roadmap.html
+## Interactive Prototype
+[View the Instructor Scheduling Portal](https://lovable.dev/preview/089UjDB1569rkK6i6VnCJNLQgCnvHO3s)
